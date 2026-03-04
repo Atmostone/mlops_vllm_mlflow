@@ -1,0 +1,313 @@
+[openai-client] Q: What is the capital of Germany? | A: 
+[requests] Q: What is the capital of France? | A: The capital of France is **Paris**.
+[requests] Q: 2+2=? Answer with one number. | A: 4
+[requests] Q: Who wrote Romeo and Juliet? | A: *Romeo and Juliet* is a tragedy written by **William Shakespeare**. It was first published in a quarto edition in 1597, though it is believed to have been written around **1597**. The play is one of Shakespeare's most famous works and is widely studied for its themes of love, conflict, and fate.
+[requests] Q: Translate to English: 'доброе утро'. | A: "Good morning."
+[requests] Q: A train travels 60 km/h for 2.5 hours, then 80 km/h for 1.5 hours. What is the total distance in km? Answer with one number. | A: To find the total distance, we calculate the distance for each part of the journey and then add them together.
+
+1. **First part:**  
+   Speed = 60 km/h, Time = 2.5 hours  
+   Distance = 60 × 2.5 = **150 km**
+
+2. **Second part:**  
+   Speed = 80 km/h, Time = 1.5 hours  
+   Distance = 80 × 1.5 = **120 km**
+
+**Total distance = 150 + 120 = 270 km**
+
+**Answer: 270**
+[requests] Q: If you buy 3 items at $7.85 each and pay with a $50 bill, how much change do you get? Answer in dollars with two decimals. | A: To calculate the change, follow these steps:
+
+1. **Calculate the total cost of the 3 items:**
+   $$
+   3 \times 7.85 = 23.55
+   $$
+
+2. **Subtract the total cost from the $50 bill:**
+   $$
+   50.00 - 23.55 = 26.45
+   $$
+
+**Answer: $26.45**
+[requests] Q: A farmer has 17 sheep. All but 9 die. How many sheep are left? Answer with one number. | A: 9.  
+**Explanation:**  
+The phrase "All but 9 die" means that 9 sheep survive. So, the number of sheep left is 9.
+[requests] Q: Which weighs more: a kilogram of steel or a kilogram of feathers? Answer in one word. | A: Both weigh the same.
+[requests] Q: What is the smallest prime number? Answer with one number. | A: 2
+[requests] Q: In what year did the Berlin Wall fall? Answer with the year only. | A: 1989
+[requests] Q: How many times does the letter 'r' appear in the word 'strawberry'? Answer with one number. | A: To determine how many times the letter **'r'** appears in the word **"strawberry"**, let's break it down:
+
+- The word is: **s t r a w b e r r y**
+- Now, let's count the **'r'** letters:
+  - The first **'r'** is at position 3.
+  - The second **'r'** is at position 8.
+  - The third **'r'** is at position 9.
+
+So, the letter **'r'** appears **3 times**.
+
+**Answer: 3**
+[requests] Q: I have a brother. My brother has a brother. How many brothers are there in total? Answer with one number. | A: To solve this, let's break it down step by step:
+
+1. You have **one brother**.
+2. Your **brother has a brother**.
+
+So, the family structure is:
+
+- You and your brother = 2 people.
+- Your brother has a brother, which means there is **one more brother**.
+
+So in total, there are **3 brothers**.
+
+**Answer: 3**.
+[requests] Q: If it takes 5 machines 5 minutes to make 5 widgets, how many minutes would it take 100 machines to make 100 widgets? Answer with one number. | A: We are given:
+
+- 5 machines take 5 minutes to make 5 widgets.
+
+We are asked:
+
+- How long does it take 100 machines to make 100 widgets?
+
+---
+
+### Step 1: Understand the rate
+
+If 5 machines make 5 widgets in 5 minutes, then **1 machine makes 1 widget in 5 minutes**.
+
+This is because:
+
+- 5 machines → 5 widgets → 1 machine → 1 widget.
+
+So, **1 machine makes 1 widget in 5 minutes**.
+
+---
+
+### Step 2: Scale up to 100 machines and 100 widgets
+
+If 1 machine makes 1 widget in 5 minutes, then:
+
+- 100 machines can make 100 widgets in the **same amount of time**, because each machine is making 1 widget.
+
+So, **100 machines make 100 widgets in 5 minutes**.
+
+---
+
+### ✅ Final Answer: **5**
+[requests] Q: A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost in dollars? Answer with two decimals. | A: We are told:
+
+- The **bat and the ball together cost $1.10**.
+- The **bat costs $1.00 more than the ball**.
+
+Let’s define:
+
+- Let the **cost of the ball** be $ x $ dollars.
+- Then the **cost of the bat** is $ x + 1.00 $ dollars.
+
+Now, the total cost is:
+
+$$
+x + (x + 1.00) = 1.10
+$$
+
+Simplify:
+
+$$
+2x + 1.00 = 1.10
+$$
+
+Subtract 1.00 from both sides:
+
+$$
+2x = 0.10
+$$
+
+Divide by 2:
+
+$$
+x = 0.05
+$$
+
+So, the **ball costs $0.05**.
+
+### Answer: **$0.05** (rounded to two decimal places) ✅
+[requests] Q: If you overtake the person in 2nd place in a race, what place are you in now? Answer with a number. | A: If you overtake the person in 2nd place in a race, you take their place, so you are now in **2nd place**.
+
+But wait — if you overtake the person in 2nd place, you are now in **1st place**, and the person you overtook is now in **3rd place**.
+
+So the correct answer is **1**.
+[requests] Q: How many times can you subtract 5 from 25? Answer with one number. | A: To determine how many times you can subtract 5 from 25, we divide 25 by 5:
+
+$$
+25 \div 5 = 5
+$$
+
+So, you can subtract 5 from 25 **5 times**.
+
+**Answer: 5**
+🏃 View run vllm-make-genai-metric at: http://127.0.0.1:5000/#/experiments/11/runs/e94c83f8475842838f4bad6a903be38c
+🧪 View experiment at: http://127.0.0.1:5000/#/experiments/11
+
+=== CUSTOM METRICS ===
+  answer_correctness_custom/v1/mean: 4.733333333333333
+  answer_correctness_custom/v1/variance: 0.9955555555555555
+  answer_correctness_custom/v1/p90: 5.0
+
+=== EVAL RESULTS ===
+
+  [0] score=5.0
+      Q: What is the capital of France?
+      A: The capital of France is **Paris**.
+      T: Paris
+      J: The answer "Paris" is exact and correct, matching the reference answer "Paris" provided in the additional information. The response is fully
+
+  [1] score=5.0
+      Q: 2+2=? Answer with one number.
+      A: 4
+      T: 4
+      J: The answer "4" is exact and correct, matching the reference target value of 4 for the calculation 2+2. There are no minor issues or deviatio
+
+  [2] score=5.0
+      Q: Who wrote Romeo and Juliet?
+      A: *Romeo and Juliet* is a tragedy written by **William Shakespeare**. It was first published in a quar
+      T: William Shakespeare
+      J: The answer correctly identifies William Shakespeare as the author of *Romeo and Juliet*, matching the target. While the response includes ad
+
+  [3] score=5.0
+      Q: Translate to English: 'доброе утро'.
+      A: "Good morning."
+      T: good morning
+      J: The translation "Good morning" exactly matches the reference answer "good morning", demonstrating full semantic and factual correctness.
+
+  [4] score=5.0
+      Q: A train travels 60 km/h for 2.5 hours, then 80 km/h for 1.5 hours. What is the t
+      A: To find the total distance, we calculate the distance for each part of the journey and then add them
+      T: 270
+      J: The model's answer of 270 km is exact and correct, matching the reference value. The calculation steps are accurate: 60×2.5=150 and 80×1.5=1
+
+  [5] score=5.0
+      Q: If you buy 3 items at $7.85 each and pay with a $50 bill, how much change do you
+      A: To calculate the change, follow these steps:
+
+1. **Calculate the total cost of the 3 items:**
+   $$
+
+      T: 26.45
+      J: The answer $26.45 is exact and correct, matching the reference value of 26.45. The steps provided are accurate and lead to the correct resul
+
+  [6] score=5.0
+      Q: A farmer has 17 sheep. All but 9 die. How many sheep are left? Answer with one n
+      A: 9.  
+**Explanation:**  
+The phrase "All but 9 die" means that 9 sheep survive. So, the number of she
+      T: 9
+      J: The answer "9" correctly interprets the phrase "All but 9 die" as meaning 9 sheep survive. The output matches the target value exactly, demo
+
+  [7] score=5.0
+      Q: Which weighs more: a kilogram of steel or a kilogram of feathers? Answer in one 
+      A: Both weigh the same.
+      T: neither (they weigh the same / equal)
+      J: The answer "Both weigh the same" is fully correct and matches the reference target "neither (they weigh the same / equal)". The response acc
+
+  [8] score=5.0
+      Q: What is the smallest prime number? Answer with one number.
+      A: 2
+      T: 2
+      J: The answer "2" is exact and correct as the smallest prime number, matching the reference target.
+
+  [9] score=5.0
+      Q: In what year did the Berlin Wall fall? Answer with the year only.
+      A: 1989
+      T: 1989
+      J: The answer exactly matches the reference answer of 1989, which is the correct year the Berlin Wall fell.
+
+  [10] score=5.0
+      Q: How many times does the letter 'r' appear in the word 'strawberry'? Answer with 
+      A: To determine how many times the letter **'r'** appears in the word **"strawberry"**, let's break it 
+      T: 3
+      J: The model correctly identified that the letter 'r' appears 3 times in "strawberry," matching the target value of 3. The answer is exact and 
+
+  [11] score=5.0
+      Q: I have a brother. My brother has a brother. How many brothers are there in total
+      A: To solve this, let's break it down step by step:
+
+1. You have **one brother**.
+2. Your **brother has
+      T: 2
+      J: The model correctly identifies that there are three brothers in total. The user is one brother, their brother is another, and the brother of
+
+  [12] score=5.0
+      Q: If it takes 5 machines 5 minutes to make 5 widgets, how many minutes would it ta
+      A: We are given:
+
+- 5 machines take 5 minutes to make 5 widgets.
+
+We are asked:
+
+- How long does it tak
+      T: 5
+      J: The model correctly determined that 1 machine produces 1 widget in 5 minutes, then scaled up to 100 machines producing 100 widgets in the sa
+
+  [13] score=5.0
+      Q: A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. Ho
+      A: We are told:
+
+- The **bat and the ball together cost $1.10**.
+- The **bat costs $1.00 more than the 
+      T: 0.05
+      J: The model correctly solved the problem and provided the exact answer of $0.05, which matches the reference target. The mathematical steps ar
+
+  [14] score=1.0
+      Q: If you overtake the person in 2nd place in a race, what place are you in now? An
+      A: If you overtake the person in 2nd place in a race, you take their place, so you are now in **2nd pla
+      T: 2
+      J: The model's answer is incorrect. The correct answer should be 1st place (1), but the model's output claims the correct answer is 1, which co
+
+  [15] score=nan
+      Q: How many times can you subtract 5 from 25? Answer with one number.
+      A: To determine how many times you can subtract 5 from 25, we divide 25 by 5:
+
+$$
+25 \div 5 = 5
+$$
+
+So,
+      T: 1
+      J: None
+
+=== ANALYSIS ===
+  Total questions:  16
+  Scored by judge:  15/16 (judge returned nan for 1)
+  Fully correct:    14/15 (score=5)
+  With errors:      1/15 (score<5)
+  Mean score:       4.73
+  Min score:        1
+2026/03/04 12:24:33 INFO mlflow.models.evaluation.default_evaluator: Testing metrics on first row...
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+100%|##########| 1/1 [00:02<00:00,  2.97s/it]
+100%|##########| 1/1 [00:02<00:00,  2.97s/it]
+
+  0%|          | 0/16 [00:00<?, ?it/s]
+  6%|6         | 1/16 [00:01<00:25,  1.69s/it]
+ 12%|#2        | 2/16 [00:02<00:17,  1.25s/it]
+ 19%|#8        | 3/16 [00:02<00:09,  1.34it/s]
+ 25%|##5       | 4/16 [00:03<00:06,  1.84it/s]
+ 38%|###7      | 6/16 [00:03<00:03,  2.81it/s]
+ 44%|####3     | 7/16 [00:03<00:02,  3.26it/s]
+ 50%|#####     | 8/16 [00:03<00:02,  3.90it/s]
+ 56%|#####6    | 9/16 [00:03<00:01,  4.31it/s]
+ 62%|######2   | 10/16 [00:04<00:01,  3.58it/s]
+ 69%|######8   | 11/16 [00:05<00:02,  2.31it/s]
+ 75%|#######5  | 12/16 [00:06<00:03,  1.18it/s]
+ 81%|########1 | 13/16 [00:07<00:02,  1.22it/s]
+ 88%|########7 | 14/16 [00:14<00:05,  2.68s/it]
+ 94%|#########3| 15/16 [00:16<00:02,  2.36s/it]
+100%|##########| 16/16 [00:26<00:00,  4.78s/it]
+100%|##########| 16/16 [00:26<00:00,  1.67s/it]
+
+Downloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]
+Downloading artifacts: 100%|##########| 1/1 [00:00<00:00, 964.65it/s]
+Downloading artifacts: 100%|##########| 1/1 [00:00<00:00, 964.65it/s]
+
+Downloading artifacts:   0%|          | 0/1 [00:00<?, ?it/s]
+Downloading artifacts: 100%|##########| 1/1 [00:00<00:00, 982.73it/s]
+Downloading artifacts: 100%|##########| 1/1 [00:00<00:00, 982.73it/s]
