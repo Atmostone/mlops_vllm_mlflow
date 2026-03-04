@@ -1,0 +1,48 @@
+services:
+  vllm:
+    image: vllm/vllm-openai:latest
+    ports:
+      - "8000:8000"
+    volumes:
+      - huggingface-cache:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    ipc: host
+    command:
+      - --model
+      - Qwen/Qwen3-4B-AWQ
+      - --port
+      - "8000"
+      - --max-model-len
+      - "8192"
+      - --reasoning-parser
+      - deepseek_r1
+      - --gpu-memory-utilization
+      - "0.85"
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v3.10.0
+    ports:
+      - "5000:5000"
+    volumes:
+      - mlflow-data:/mlflow
+    command:
+      - mlflow
+      - server
+      - --host
+      - "0.0.0.0"
+      - --port
+      - "5000"
+      - --backend-store-uri
+      - sqlite:///mlflow/mlflow.db
+      - --default-artifact-root
+      - /mlflow/artifacts
+
+volumes:
+  huggingface-cache:
+  mlflow-data:
